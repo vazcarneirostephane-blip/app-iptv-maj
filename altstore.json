@@ -15,18 +15,18 @@
                      "tintColor":  "#5EEAD4",
                      "category":  "entertainment",
                      "version":  "1.1.0",
-                     "versionDate":  "2026-12-21T11:38:27+01:00",
-                     "downloadURL":  "https://github.com/vazcarneirostephane-blip/app-iptv-maj/releases/download/v202612211134/App-IPTV.ipa",
-                     "size":  15212715,
+                     "versionDate":  "2026-12-21T21:25:40+01:00",
+                     "downloadURL":  "https://github.com/vazcarneirostephane-blip/app-iptv-maj/releases/download/v202612212121/App-IPTV.ipa",
+                     "size":  15217939,
                      "versions":  [
                                       {
                                           "version":  "1.1.0",
-                                          "buildVersion":  "510392",
-                                          "marketingVersion":  "202612211132",
-                                          "date":  "2026-12-21T11:38:27+01:00",
-                                          "localizedDescription":  "Version 202612211132",
-                                          "downloadURL":  "https://github.com/vazcarneirostephane-blip/app-iptv-maj/releases/download/v202612211134/App-IPTV.ipa",
-                                          "size":  15212715,
+                                          "buildVersion":  "510979",
+                                          "marketingVersion":  "202612212119",
+                                          "date":  "2026-12-21T21:25:40+01:00",
+                                          "localizedDescription":  "Version 202612212119",
+                                          "downloadURL":  "https://github.com/vazcarneirostephane-blip/app-iptv-maj/releases/download/v202612212121/App-IPTV.ipa",
+                                          "size":  15217939,
                                           "minOSVersion":  "15.0"
                                       }
                                   ],
